@@ -1,0 +1,27 @@
+
+  .avatar-card { transition: 0.3s; }
+  .avatar-card:hover { transform: scale(1.03); }
+@media (max-width: 600px) {
+  .avatar-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .avatar-card {
+    padding: 1rem;
+  }
+  .dashboard {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .task-list input[type="text"] {
+    width: 100%;
+  }
+  .top-bar {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.75rem;
+  }
+  button {
+    width: 100%;
+  }
+}
